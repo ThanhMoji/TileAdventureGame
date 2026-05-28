@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 179ed2143c2a86d479583f8053d0a408, type: 3}
+  m_Name: Level_1
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  tiles:
+  - iconId: 7
+    position: {x: -247.5, y: 305}
+    layer: 0
+  - iconId: 4
+    position: {x: -122.5, y: 305}
+    layer: 0
+  - iconId: 14
+    position: {x: 2.5, y: 305}
+    layer: 0
+  - iconId: 14
+    position: {x: 127.5, y: 305}
+    layer: 0
+  - iconId: 5
+    position: {x: -247.5, y: 180}
+    layer: 0
+  - iconId: 7
+    position: {x: -122.5, y: 180}
+    layer: 0
+  - iconId: 8
+    position: {x: 2.5, y: 180}
+    layer: 0
+  - iconId: 8
+    position: {x: 127.5, y: 180}
+    layer: 0
+  - iconId: 9
+    position: {x: -247.5, y: 55}
+    layer: 0
+  - iconId: 2
+    position: {x: -122.5, y: 55}
+    layer: 0
+  - iconId: 2
+    position: {x: 2.5, y: 55}
+    layer: 0
+  - iconId: 5
+    position: {x: 127.5, y: 55}
+    layer: 0
+  - iconId: 4
+    position: {x: -187.5, y: 245}
+    layer: 1
+  - iconId: 2
+    position: {x: -62.5, y: 245}
+    layer: 1
+  - iconId: 4
+    position: {x: 62.5, y: 245}
+    layer: 1
+  - iconId: 9
+    position: {x: 187.5, y: 245}
+    layer: 1
+  - iconId: 4
+    position: {x: -187.5, y: 120}
+    layer: 1
+  - iconId: 7
+    position: {x: -62.5, y: 120}
+    layer: 1
+  - iconId: 11
+    position: {x: 62.5, y: 120}
+    layer: 1
+  - iconId: 4
+    position: {x: 187.5, y: 120}
+    layer: 1
+  - iconId: 9
+    position: {x: -187.5, y: -5}
+    layer: 1
+  - iconId: 9
+    position: {x: -62.5, y: -5}
+    layer: 1
+  - iconId: 6
+    position: {x: 62.5, y: -5}
+    layer: 1
+  - iconId: 9
+    position: {x: 187.5, y: -5}
+    layer: 1
+  - iconId: 9
+    position: {x: -127.5, y: 185}
+    layer: 2
+  - iconId: 6
+    position: {x: -2.5, y: 185}
+    layer: 2
+  - iconId: 5
+    position: {x: 122.5, y: 185}
+    layer: 2
+  - iconId: 14
+    position: {x: 247.5, y: 185}
+    layer: 2
+  - iconId: 9
+    position: {x: -127.5, y: 60}
+    layer: 2
+  - iconId: 8
+    position: {x: -2.5, y: 60}
+    layer: 2
+  - iconId: 9
+    position: {x: 122.5, y: 60}
+    layer: 2
+  - iconId: 11
+    position: {x: 247.5, y: 60}
+    layer: 2
+  - iconId: 6
+    position: {x: -127.5, y: -65}
+    layer: 2
+  - iconId: 11
+    position: {x: -2.5, y: -65}
+    layer: 2
+  - iconId: 4
+    position: {x: 122.5, y: -65}
+    layer: 2
+  - iconId: 9
+    position: {x: 247.5, y: -65}
+    layer: 2
